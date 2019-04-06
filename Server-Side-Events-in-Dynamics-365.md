@@ -1,1 +1,1 @@
-placeholder
+Typical questions here are: How long did my plugin take to run? If I'm making a call to an external API how I can determine if there is an issue with my integration? Has the integration impacted expected performance? How can log server side events without impacting my organization's database size?
