@@ -1,0 +1,1 @@
+placeholder for Azure Storage Blobs and Continuous Export. Also discuss PBI native intgeration.
