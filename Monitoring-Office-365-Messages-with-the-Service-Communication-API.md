@@ -1,0 +1,1 @@
+Here's a reference to a blog post on the PFE blog CRM in the Field: https://community.dynamics.com/crm/b/crminthefield/archive/2018/06/13/monitoring-dynamics-365-ce-service-health-and-messages-using-the-microsoft-office-365-service-communications-api
