@@ -1,7 +1,7 @@
 Log Analytics Reference:
 https://github.com/uglide/azure-content/blob/master/articles/log-analytics/log-analytics-azure-storage.md
 
-Overview:
+## Overview:
 Monitoring your Dynamics 365 organization can provide administrators and developers deep insights into the current state of the application, positive/negative trends and the ability to stay proactive on particular high value events.
 Microsoft Azure offers many solutions to monitor, each with varying abilities and considerations including scale, cost, retention, etc.
 
