@@ -11,5 +11,9 @@ Application Insights allows developers to write messages to a workspace designed
 ## Log Analytics:
 Log Analytics is the successor to OMS workspace and allows data readers to go to a centralized area for data querying. It has the ability to read from blob storage and event hub making it suitable for pretty much any workload. It has the ability, using the app function, to read data directly from Application Insights as well.
 
+## Dynamics 365:
+I would suggest implementing Application Insights as my preferred choice for event tracking. Application Insights provides out of the box excellent exception formatting, user information and device information. While some of this maybe available for Log Analytics I find that Application Insights seems to be the clear choice for client and server side events as well as monitoring application (.NET, Java, etc.) that may utilize the SDK or WebAPI.
 
+## Connected Resources
+This is where the decision gets a bit harder but from my experience Log Analytics is my preferred choice for system type event and logs. So connected resources such as Azure SQL Database (Data Export Service), Azure Data Factory, Azure Service Bus, Azure Event Hub, Azure Kubernetes, etc. are logical choices to use Log Analytics. The one specific area where you may choose to evaluate continued usage of Application Insights is Azure Functions or listeners/subscribers for Azure Service Bus messages and topics. 
 
