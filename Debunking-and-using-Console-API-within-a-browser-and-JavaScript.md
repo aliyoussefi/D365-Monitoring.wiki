@@ -9,7 +9,7 @@ Logging can be achieved using multiple methods informing the browser of the seve
 * console.error
 A common example for output to the console API is: 
 `console.log('Hello World!');`
-Another example from the Mozilla Referenc[Mozilla Reference - Console Usage](https://developer.mozilla.org/en-US/docs/Web/API/Console#Usage)Mozilla Reference could be:
+Another example from the [Mozilla Reference - Console Usage](https://developer.mozilla.org/en-US/docs/Web/API/Console#Usage) could be:
 `var someObject = { str: "Some text", id: 5 };
 console.log(someObject);`
 and the output:
