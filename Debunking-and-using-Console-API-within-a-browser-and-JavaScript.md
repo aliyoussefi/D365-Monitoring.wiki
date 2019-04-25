@@ -8,9 +8,14 @@ Logging can be achieved using multiple methods informing the browser of the seve
 * console.warn
 * console.error
 A common example for output to the console API is: 
+
 `console.log('Hello World!');`
+
 Another example from the [Mozilla Reference - Console Usage](https://developer.mozilla.org/en-US/docs/Web/API/Console#Usage) could be:
+
 `var someObject = { str: "Some text", id: 5 };
 console.log(someObject);`
+
 and the output:
+
 `[09:27:13.475] ({str:"Some text", id:5})`
