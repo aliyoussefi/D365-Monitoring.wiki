@@ -1,5 +1,19 @@
 ## Azure Service Bus
-test
+[Azure Service Bus metrics in Azure Monitor](https://docs.microsoft.com/en-us/azure/service-bus-messaging/service-bus-metrics-azure-monitor)
+
+[Service Bus diagnostic logs](https://docs.microsoft.com/en-us/azure/service-bus-messaging/service-bus-diagnostic-logs)
+
+**Definition of Operation Log Schema:**
+Name - Description
+ActivityId - Internal ID, used for tracking
+EventName - Operation name
+resourceId - Azure Resource Manager resource ID
+SubscriptionId - Subscription ID
+EventTimeString - Operation time
+EventProperties - Operation properties
+Status - Operation status
+Caller - Caller of operation (Azure portal or management client)
+category - OperationalLogs
 
 ## Azure Functions
 [Monitor Azure Functions](https://docs.microsoft.com/en-us/azure/azure-functions/functions-monitoring)
