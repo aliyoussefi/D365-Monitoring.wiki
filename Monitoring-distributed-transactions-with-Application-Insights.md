@@ -44,6 +44,8 @@ You can view two types of logs for Azure Event Hubs:
 
 
 ## Azure Plugin Listeners
+[Monitoring usage and performance in Classic Windows Desktop apps](https://docs.microsoft.com/en-us/azure/azure-monitor/app/windows-desktop)
+
 
 ## Application Insights Pricing
 [Monitor Pricing](https://azure.microsoft.com/en-us/pricing/details/monitor/)
