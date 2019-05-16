@@ -5,14 +5,23 @@
 
 **Definition of Operation Log Schema:**
 Name - Description
+
 ActivityId - Internal ID, used for tracking
+
 EventName - Operation name
+
 resourceId - Azure Resource Manager resource ID
+
 SubscriptionId - Subscription ID
+
 EventTimeString - Operation time
+
 EventProperties - Operation properties
+
 Status - Operation status
+
 Caller - Caller of operation (Azure portal or management client)
+
 category - OperationalLogs
 
 ## Azure Functions
