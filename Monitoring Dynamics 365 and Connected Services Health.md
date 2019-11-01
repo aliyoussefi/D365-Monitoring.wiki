@@ -10,7 +10,7 @@ Staying up to date on organization health is key to all online deployment within
 
 The [Azure Status Homepage](https://azure.microsoft.com/status/) provides you with a global view of the health of Azure services. With Azure status, you can get up-to-the-minute information on service availability. Everyone has access to Azure status and can view all services that report their service health. 
 
-<insert>
+<img src=" https://raw.githubusercontent.com/wiki/aliyoussefi/D365-Monitoring/Artifacts/Azure-Status-Front-Page.png" style="zoom: 50%;" />
 
 Here you can view all of the data centers by region for current health and [previous statues](https://azure.microsoft.com/en-us/status/history/). The statuses can be broken down into specific categories such as:
 
@@ -21,21 +21,21 @@ Here you can view all of the data centers by region for current health and [prev
 
 The Azure Status page also provides a helpful [RSS feed](https://azurestatuscdn.azureedge.net/en-us/status/feed/) which can be subscribed to for notifications on changes to service health. This feed can be added to most readers or application that have reader capabilities such as Outlook. 
 
+
+
 #### *Stay Up to Date utilizing workloads located outside of Azure*
 
 [While viewing the current status of Azure Services](https://status.azure.com/en-us/status) is a great way to see current health it requires the human element to review and take action. One technique can be to rely on the RSS feed and trigger off of changes using workloads outside of Azure such as IF This Then That (IFTTT.org). 
 
-<insert>
+<img src=" https://raw.githubusercontent.com/wiki/aliyoussefi/D365-Monitoring/Artifacts/IFTTT-Azure-Status-Feed.JPG" style="zoom:33%;" />
 
 Another option is to follow the official Azure Status Twitter feed (which can also be automated) to get broadcasted updates.
 
-<insert>
-
-
+<img src=" https://raw.githubusercontent.com/wiki/aliyoussefi/D365-Monitoring/Artifacts/Azure-Status-Twitter.JPG" style="zoom:33%;" />
 
 #### *Service Health Notifications*
 
-![See the source image](file:///C:/Users/alyousse/AppData/Local/Packages/Microsoft.Office.OneNote_8wekyb3d8bbwe/TempState/msohtmlclip/clip_image001.png)
+<img src=" https://raw.githubusercontent.com/wiki/aliyoussefi/D365-Monitoring/Artifacts/Health-Monitoring-Heart.png" style="zoom: 50%;" />
 
 Using Azure Monitor we can setup alerts that will notify or even automate preventive workloads. Imagine a scenario where a resource such as Azure Active Directory that is heavily relied on is in a state of degradation. In the past, solutions to check for this state may have included design patterns like [Health Endpoint Monitoring](https://docs.microsoft.com/en-us/azure/architecture/patterns/health-endpoint-monitoring) consistently monitoring health. Utilizing Azure Monitor we can attempt to use this same pattern in a scheduled approach used only when truly needed. 
 
@@ -81,7 +81,7 @@ Some of the highlights here include:
 
 •Configure resource health alerts using Resource Manager templates
 
-#### *References*
+***References***
 
 What is Resource Health?
 
