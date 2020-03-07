@@ -27,7 +27,7 @@ The Azure Status page also provides a helpful [RSS feed](https://azurestatuscdn.
 
 [While viewing the current status of Azure Services](https://status.azure.com/en-us/status) is a great way to see current health it requires the human element to review and take action. One technique can be to rely on the RSS feed and trigger off of changes using workloads outside of Azure such as IF This Then That (IFTTT.org). 
 
-<img src=" https://raw.githubusercontent.com/wiki/aliyoussefi/D365-Monitoring/Artifacts/IFTTT-Azure-Status-Feed.JPG" style="zoom:33%;" />
+<img src=" https://raw.githubusercontent.com/wiki/aliyoussefi/D365-Monitoring/Artifacts/IFTTT-Azure-Status-Feed.JPG" style="zoom: 33%;" />
 
 Another option is to follow the official Azure Status Twitter feed (which can also be automated) to get broadcasted updates.
 
